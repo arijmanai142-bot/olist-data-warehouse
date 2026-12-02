@@ -1,0 +1,4 @@
+# Données brutes (trop lourdes) : à télécharger depuis Kaggle
+data/
+*.zip
+~$*
